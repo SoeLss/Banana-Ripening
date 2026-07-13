@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Latar Belakang semi-transparan agar warna background utama mengintip sedikit -->
+    <solid android:color="@color/appBackground" />
+
+    <!-- Sudut Melengkung Halus (16dp memberikan estetika modern) -->
+    <corners android:radius="16dp" />
+
+    <!-- Garis Tepi (Stroke) tipis pembentuk efek kilau kaca -->
+    <stroke
+        android:width="1.5dp"
+        android:color="@color/glassStroke" />
+</shape>

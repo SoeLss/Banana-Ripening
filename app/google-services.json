@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "128679270771",
+    "project_id": "pisang-76a28",
+    "storage_bucket": "pisang-76a28.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128679270771:android:6312bc7a140552ae234d06",
+        "android_client_info": {
+          "package_name": "com.example.bananaripening"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh0u8mZngLcujmzSLgD9fxP6d_BEhO4xg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
